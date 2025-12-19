@@ -1,0 +1,3 @@
+openai>=1.0.0
+
+# Add numpy later, idk how to do it

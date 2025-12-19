@@ -1,0 +1,65 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the capital of France?",
+      "correct_answer": "Paris",
+      "grading_criteria": "Answer must correctly identify Paris as the capital of France"
+    },
+    {
+      "id": 2,
+      "question": "What is the chemical symbol for gold?",
+      "correct_answer": "Au",
+      "grading_criteria": "Answer must include 'Au' as the chemical symbol"
+    },
+    {
+      "id": 3,
+      "question": "Who wrote the play 'Romeo and Juliet'?",
+      "correct_answer": "William Shakespeare",
+      "grading_criteria": "Answer must identify William Shakespeare as the author"
+    },
+    {
+      "id": 4,
+      "question": "What is the largest planet in our solar system?",
+      "correct_answer": "Jupiter",
+      "grading_criteria": "Answer must correctly identify Jupiter as the largest planet"
+    },
+    {
+      "id": 5,
+      "question": "In what year did World War II end?",
+      "correct_answer": "1945",
+      "grading_criteria": "Answer must include the year 1945"
+    },
+    {
+      "id": 6,
+      "question": "What is the square root of 144?",
+      "correct_answer": "12",
+      "grading_criteria": "Answer must state that the square root of 144 is 12"
+    },
+    {
+      "id": 7,
+      "question": "What programming language was created by Guido van Rossum?",
+      "correct_answer": "Python",
+      "grading_criteria": "Answer must identify Python as the programming language"
+    },
+    {
+      "id": 8,
+      "question": "What is the speed of light in a vacuum, in meters per second (approximate)?",
+      "correct_answer": "299,792,458 m/s (approximately 3 x 10^8 m/s)",
+      "grading_criteria": "Answer should be approximately 3 x 10^8 m/s or 299,792,458 m/s or similar accurate value"
+    },
+    {
+      "id": 9,
+      "question": "What is the main function of mitochondria in a cell?",
+      "correct_answer": "To produce energy (ATP) for the cell",
+      "grading_criteria": "Answer must mention energy production, ATP generation, or describe mitochondria as the powerhouse of the cell"
+    },
+    {
+      "id": 10,
+      "question": "What is the derivative of x^2 with respect to x?",
+      "correct_answer": "2x",
+      "grading_criteria": "Answer must state that the derivative is 2x"
+    }
+  ]
+}
+
